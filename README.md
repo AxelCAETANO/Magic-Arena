@@ -96,7 +96,7 @@ npm run preview
 
 Le projet est automatiquement déployé sur GitHub Pages via GitHub Actions.
 
-**🎮 JOUER EN LIGNE :** https://univercraft.github.io/Magic-Arena/
+**🎮 JOUER EN LIGNE :** https://AxelCAETANO.github.io/Magic-Arena/
 
 ### Configuration manuelle
 
